@@ -3,6 +3,96 @@
   "snapshot": "19 November 2026",
   "books": [
     {
+      "title": "Cara Mengulang Pelajaran Agar Tidak Lupa",
+      "categories": [
+        "Tholabul Ilmi"
+      ],
+      "source": "https://ebooksunnah.com/tholabul-ilmi/cara-mengulang-pelajaran-agar-tidak-lupa",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Sakit Sesaat ‘Tuk Sembuh Selamanya",
+      "categories": [
+        "Tazkiyatun Nafs"
+      ],
+      "source": "https://ebooksunnah.com/tazkiyatun-nafs/sakit-sesaat-tuk-sembuh-selamanya",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Tips Agar Bisa Bangun Shalat Tahajjud",
+      "categories": [
+        "Dakwah"
+      ],
+      "source": "https://ebooksunnah.com/dakwah/tips-agar-bisa-bangun-shalat-tahajjud",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
+    },
+    {
+      "title": "30 Sebab Seseorang Dimasukkan ke Surga",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/30-sebab-seseorang-dimasukkan-ke-surga",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Salman Al Farisi – Pemburu Hidayah",
+      "categories": [
+        "Sirah Nabawiyah"
+      ],
+      "source": "https://ebooksunnah.com/sirah-nabawiyah/salman-al-farisi-pemburu-hidayah",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Aku dan Engkau Seperti Abu Zara' dan Ummu Zara'",
+      "categories": [
+        "Muslimah & Keluarga"
+      ],
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/aku-dan-engkau-seperti-abu-zara-dan-ummu-zara",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Racun FOMO",
+      "categories": [
+        "Dakwah"
+      ],
+      "source": "https://ebooksunnah.com/dakwah/racun-fomo",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Fatherless: Krisis Pengasuhan yang Sedang Mengancam Generasi",
+      "categories": [
+        "Muslimah & Keluarga"
+      ],
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/fatherless-krisis-pengasuhan-yang-sedang-mengancam-generasi",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Mengenal Khawarij: Sejarah, Pemikiran dan Penyimpangan Akidah Mereka",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/mengenal-khawarij-sejarah-pemikiran-dan-penyimpangan-akidah-mereka",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Mendudukkan Status Hadits Perpecahan Umat",
+      "categories": [
+        "Hadits"
+      ],
+      "source": "https://ebooksunnah.com/hadits/mendudukkan-status-hadits-perpecahan-umat",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
+    },
+    {
       "title": "Misteri Tempat Kematian",
       "categories": [
         "Dakwah"
@@ -4338,7 +4428,9 @@
       "categories": [
         "Hadits"
       ],
-      "source": "https://ebooksunnah.com/hadits/arbain-ragam-siksa-neraka"
+      "source": "https://ebooksunnah.com/hadits/arbain-ragam-siksa-neraka",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3921,
@@ -4346,7 +4438,9 @@
       "categories": [
         "Dzikir & Do'a"
       ],
-      "source": "https://ebooksunnah.com/dzikir-do-a/3-doa-nabi-sulaiman"
+      "source": "https://ebooksunnah.com/dzikir-do-a/3-doa-nabi-sulaiman",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3920,
@@ -4354,7 +4448,9 @@
       "categories": [
         "Tholabul Ilmi"
       ],
-      "source": "https://ebooksunnah.com/tholabul-ilmi/3-bahaya-kikir-dalam-berbagi-ilmu"
+      "source": "https://ebooksunnah.com/tholabul-ilmi/3-bahaya-kikir-dalam-berbagi-ilmu",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3919,
@@ -4362,7 +4458,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/ikuti-sunnah-jauhi-bidah"
+      "source": "https://ebooksunnah.com/dakwah/ikuti-sunnah-jauhi-bidah",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3918,
@@ -4370,7 +4468,9 @@
       "categories": [
         "Muslimah & Keluarga"
       ],
-      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/kriteria-istri-terbaik"
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/kriteria-istri-terbaik",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3917,
@@ -4378,7 +4478,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/3-tipe-manusia-terhadap-sifat-malu"
+      "source": "https://ebooksunnah.com/dakwah/3-tipe-manusia-terhadap-sifat-malu",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3916,
@@ -4386,7 +4488,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/ketika-ustaz-mulai-diartiskan"
+      "source": "https://ebooksunnah.com/dakwah/ketika-ustaz-mulai-diartiskan",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3915,
@@ -4394,7 +4498,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/terapi-penyakit-kepo"
+      "source": "https://ebooksunnah.com/dakwah/terapi-penyakit-kepo",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3913,
@@ -4403,7 +4509,9 @@
         "Tholabul Ilmi",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/tholabul-ilmi/dengan-mengajar-kita-belajar"
+      "source": "https://ebooksunnah.com/tholabul-ilmi/dengan-mengajar-kita-belajar",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3912,
@@ -4411,7 +4519,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/fenomena-boti-jangan-dinormalisasi"
+      "source": "https://ebooksunnah.com/dakwah/fenomena-boti-jangan-dinormalisasi",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3911,
@@ -4419,7 +4529,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/jangan-mau-kalah-dalam-kebaikan"
+      "source": "https://ebooksunnah.com/dakwah/jangan-mau-kalah-dalam-kebaikan",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3910,
@@ -4428,7 +4540,9 @@
         "Tarikh",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/tarikh/kisah-kisah-para-nabi-02"
+      "source": "https://ebooksunnah.com/tarikh/kisah-kisah-para-nabi-02",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3909,
@@ -4437,7 +4551,9 @@
         "Tarikh",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/tarikh/kisah-kisah-para-nabi-01"
+      "source": "https://ebooksunnah.com/tarikh/kisah-kisah-para-nabi-01",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3908,
@@ -4445,7 +4561,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/perantara-antara-allah-dan-makhluk"
+      "source": "https://ebooksunnah.com/aqidah/perantara-antara-allah-dan-makhluk",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3907,
@@ -4453,7 +4571,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/kritik-atas-martib-al-ijm"
+      "source": "https://ebooksunnah.com/dakwah/kritik-atas-martib-al-ijm",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3906,
@@ -4461,7 +4581,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/berkumpulnya-pasukan-islam-untuk-menyerang-kaum-muaththilah-dan-jahmiyyah"
+      "source": "https://ebooksunnah.com/aqidah/berkumpulnya-pasukan-islam-untuk-menyerang-kaum-muaththilah-dan-jahmiyyah",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3905,
@@ -4469,7 +4591,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-08"
+      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-08",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3904,
@@ -4477,7 +4601,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-07"
+      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-07",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3903,
@@ -4485,7 +4611,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-06"
+      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-06",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3902,
@@ -4493,7 +4621,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-05"
+      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-05",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3901,
@@ -4501,7 +4631,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-04"
+      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-04",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3900,
@@ -4509,7 +4641,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-03"
+      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-03",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3899,
@@ -4517,7 +4651,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-02"
+      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-02",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3898,
@@ -4525,7 +4661,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-01"
+      "source": "https://ebooksunnah.com/aqidah/mengungkap-kerancuan-kaum-jahmiyah-dalam-mendasarkan-bidah-bidah-kalam-mereka-01",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3897,
@@ -4533,7 +4671,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/intisari-ilmu"
+      "source": "https://ebooksunnah.com/dakwah/intisari-ilmu",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3896,
@@ -4541,7 +4681,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/kitab-tauhid-dan-penetapan-sifat-allah-azza-wa-jalla"
+      "source": "https://ebooksunnah.com/aqidah/kitab-tauhid-dan-penetapan-sifat-allah-azza-wa-jalla",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3895,
@@ -4549,7 +4691,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/tinggalkan-perdebatan-tuk-raih-istana-di-surga"
+      "source": "https://ebooksunnah.com/dakwah/tinggalkan-perdebatan-tuk-raih-istana-di-surga",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3893,
@@ -4557,7 +4701,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/jangan-tinggalkan-shalat-witir-wahai-saudaraku"
+      "source": "https://ebooksunnah.com/dakwah/jangan-tinggalkan-shalat-witir-wahai-saudaraku",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3891,
@@ -4565,7 +4711,9 @@
       "categories": [
         "Muslimah & Keluarga"
       ],
-      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/keutamaan-bersabar-disakiti-pasangan-dan-solusinya"
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/keutamaan-bersabar-disakiti-pasangan-dan-solusinya",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3890,
@@ -4573,7 +4721,9 @@
       "categories": [
         "Dzikir & Do'a"
       ],
-      "source": "https://ebooksunnah.com/dzikir-do-a/doa-khusus-penangkal-kesyirikan"
+      "source": "https://ebooksunnah.com/dzikir-do-a/doa-khusus-penangkal-kesyirikan",
+      "checked_at": "2026-11-29",
+      "read_status": "not-found"
     },
     {
       "id": 3889,
@@ -36002,6 +36152,6 @@
       "source": "https://ebooksunnah.com/fiqih/e-book-ramadhan-bersama-nabi"
     }
   ],
-  "last_catalog_check": "2026-11-28",
-  "last_link_sync": "2026-11-28"
+  "last_catalog_check": "2026-11-29",
+  "last_link_sync": "2026-11-29"
 }
