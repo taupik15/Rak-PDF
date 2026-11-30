@@ -3,6 +3,186 @@
   "snapshot": "19 November 2026",
   "books": [
     {
+      "title": "Beginilah Orang-Orang Shalih Itu",
+      "categories": [
+        "Akhlak"
+      ],
+      "source": "https://ebooksunnah.com/akhlak/beginilah-orang-orang-shalih-itu",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Keyakinan dan Petunjuk Menuju Jalan Kebenaran Menurut Mazhab Salaf dan Ahli Hadis",
+      "categories": [
+        "Manhaj"
+      ],
+      "source": "https://ebooksunnah.com/manhaj/keyakinan-dan-petunjuk-menuju-jalan-kebenaran-menurut-mazhab-salaf-dan-ahli-hadis",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Al-Asma' wash-Shifat",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/al-asma-wash-shifat",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Penyakit-Penyakit Hati dan Penyembuhannya",
+      "categories": [
+        "Tazkiyatun Nafs"
+      ],
+      "source": "https://ebooksunnah.com/tazkiyatun-nafs/penyakit-penyakit-hati-dan-penyembuhannya",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Kengerian Alam Kubur",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/kengerian-alam-kubur",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Akhlak-Akhlak yang Mulia",
+      "categories": [
+        "Akhlak"
+      ],
+      "source": "https://ebooksunnah.com/akhlak/akhlak-akhlak-yang-mulia-9t1wu3",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Risalah tentang Al-Qur'an dan Kalam Alloh",
+      "categories": [
+        "Al-Quran Al-Karim"
+      ],
+      "source": "https://ebooksunnah.com/al-quran-al-karim/risalah-tentang-al-quran-dan-kalam-alloh",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Al-Kaafi 04 Dalam Fikih Imam Ahmad",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/al-kaafi-04-dalam-fikih-imam-ahmad",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Al-Kaafi 03 Dalam Fikih Imam Ahmad",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/al-kaafi-03-dalam-fikih-imam-ahmad",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Al-Kaafi 02 Dalam Fikih Imam Ahmad",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/al-kaafi-02-dalam-fikih-imam-ahmad",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Al-Kaafi 01 Dalam Fikih Imam Ahmad",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/al-kaafi-01-dalam-fikih-imam-ahmad",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Tipu Daya Setan",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/tipu-daya-setan-unkj1q",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Penjagaan Kemuliaan",
+      "categories": [
+        "Muslimah & Keluarga"
+      ],
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/penjagaan-kemuliaan",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Runtuhnya Tasawuf",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/runtuhnya-tasawuf",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Kerancuan Para Filsuf",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/kerancuan-para-filsuf",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Adab Ulama Menghadapi Penguasa - Pelajaran dari Kisah Salaf di Hadapan Khalifah",
+      "categories": [
+        "Manhaj"
+      ],
+      "source": "https://ebooksunnah.com/manhaj/adab-ulama-menghadapi-penguasa-pelajaran-dari-kisah-salaf-di-hadapan-khalifah",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Al-Maghribiyyah - Penjelasan Akidah Al-Qairawaniyyah",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/al-maghribiyyah-penjelasan-akidah-al-qairawaniyyah",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Tuntutan Ilmu atas Amal",
+      "categories": [
+        "Tholabul Ilmi"
+      ],
+      "source": "https://ebooksunnah.com/tholabul-ilmi/tuntutan-ilmu-atas-amal",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Pegangan dalam Akidah Ahlussunnah dan Para Penyelisihnya Terkait Takdir",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/pegangan-dalam-akidah-ahlussunnah-dan-para-penyelisihnya-terkait-takdir",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Bantahan yang Tepat atas Celaan Hasan al-Maliki terhadap Para Imam Dakwah dan Kurikulum Tauhid",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/bantahan-yang-tepat-atas-celaan-hasan-al-maliki-terhadap-para-imam-dakwah-dan-kurikulum-tauhid",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
+    },
+    {
       "title": "Cara Mengulang Pelajaran Agar Tidak Lupa",
       "categories": [
         "Tholabul Ilmi"
@@ -4731,7 +4911,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/kemana-semangatmu-yang-dulu"
+      "source": "https://ebooksunnah.com/dakwah/kemana-semangatmu-yang-dulu",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3888,
@@ -4739,7 +4921,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/7-dosa-besar-yang-membawa-petaka"
+      "source": "https://ebooksunnah.com/dakwah/7-dosa-besar-yang-membawa-petaka",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3887,
@@ -4748,7 +4932,9 @@
         "Muslimah & Keluarga",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/ketika-hati-ingin-bercadar-tapi-masih-malu"
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/ketika-hati-ingin-bercadar-tapi-masih-malu",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3886,
@@ -4756,7 +4942,9 @@
       "categories": [
         "Anak"
       ],
-      "source": "https://ebooksunnah.com/anak/ebook-mewarnai-untuk-anak-anak-20-gambar-mewarnai-dengan-contoh-gambar-berwarna"
+      "source": "https://ebooksunnah.com/anak/ebook-mewarnai-untuk-anak-anak-20-gambar-mewarnai-dengan-contoh-gambar-berwarna",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3885,
@@ -4764,7 +4952,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/bila-esok-engkau-tiada"
+      "source": "https://ebooksunnah.com/dakwah/bila-esok-engkau-tiada",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3884,
@@ -4772,7 +4962,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/lulusan-pesantren-antara-realita-dan-ekspektasi"
+      "source": "https://ebooksunnah.com/dakwah/lulusan-pesantren-antara-realita-dan-ekspektasi",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3883,
@@ -4785,7 +4977,9 @@
         "Akhlak",
         "Biografi"
       ],
-      "source": "https://ebooksunnah.com/sirah-nabawiyah/zadul-maad-05-bekal-akhirat-dalam-petunjuk-sebaik-baik-hamba"
+      "source": "https://ebooksunnah.com/sirah-nabawiyah/zadul-maad-05-bekal-akhirat-dalam-petunjuk-sebaik-baik-hamba",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3882,
@@ -4798,7 +4992,9 @@
         "Akhlak",
         "Biografi"
       ],
-      "source": "https://ebooksunnah.com/sirah-nabawiyah/zadul-maad-04-bekal-akhirat-dalam-petunjuk-sebaik-baik-hamba"
+      "source": "https://ebooksunnah.com/sirah-nabawiyah/zadul-maad-04-bekal-akhirat-dalam-petunjuk-sebaik-baik-hamba",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3881,
@@ -4811,7 +5007,9 @@
         "Akhlak",
         "Biografi"
       ],
-      "source": "https://ebooksunnah.com/sirah-nabawiyah/zadul-maad-03-bekal-akhirat-dalam-petunjuk-sebaik-baik-hamba"
+      "source": "https://ebooksunnah.com/sirah-nabawiyah/zadul-maad-03-bekal-akhirat-dalam-petunjuk-sebaik-baik-hamba",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3880,
@@ -4824,7 +5022,9 @@
         "Akhlak",
         "Biografi"
       ],
-      "source": "https://ebooksunnah.com/sirah-nabawiyah/zadul-maad-02-bekal-akhirat-dalam-petunjuk-sebaik-baik-hamba"
+      "source": "https://ebooksunnah.com/sirah-nabawiyah/zadul-maad-02-bekal-akhirat-dalam-petunjuk-sebaik-baik-hamba",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3879,
@@ -4837,7 +5037,9 @@
         "Akhlak",
         "Biografi"
       ],
-      "source": "https://ebooksunnah.com/sirah-nabawiyah/zadul-maad-01-bekal-akhirat-dalam-petunjuk-sebaik-baik-hamba"
+      "source": "https://ebooksunnah.com/sirah-nabawiyah/zadul-maad-01-bekal-akhirat-dalam-petunjuk-sebaik-baik-hamba",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3878,
@@ -4845,7 +5047,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/ghayatul-amani-02-bantahan-terhadap-an-nabhani"
+      "source": "https://ebooksunnah.com/dakwah/ghayatul-amani-02-bantahan-terhadap-an-nabhani",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3877,
@@ -4853,7 +5057,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/ghayatul-amani-01-bantahan-terhadap-an-nabhani"
+      "source": "https://ebooksunnah.com/dakwah/ghayatul-amani-01-bantahan-terhadap-an-nabhani",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3876,
@@ -4861,7 +5067,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/penuhilah-medsos-dengan-konten-dakwah"
+      "source": "https://ebooksunnah.com/dakwah/penuhilah-medsos-dengan-konten-dakwah",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3875,
@@ -4869,7 +5077,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/jangan-hanya-semangat-ngaji-ketika-daurah-saja"
+      "source": "https://ebooksunnah.com/dakwah/jangan-hanya-semangat-ngaji-ketika-daurah-saja",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3874,
@@ -4878,7 +5088,9 @@
         "Tholabul Ilmi",
         "Al-Quran Al-Karim"
       ],
-      "source": "https://ebooksunnah.com/tholabul-ilmi/mufrodat-surat-an-naba"
+      "source": "https://ebooksunnah.com/tholabul-ilmi/mufrodat-surat-an-naba",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3873,
@@ -4886,7 +5098,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/fiqih-istikhoroh-meminta-pilihan-terbaik-kepada-alloh"
+      "source": "https://ebooksunnah.com/fiqih/fiqih-istikhoroh-meminta-pilihan-terbaik-kepada-alloh",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3872,
@@ -4894,7 +5108,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/ringkasan-minhaj-as-sunnah-02"
+      "source": "https://ebooksunnah.com/aqidah/ringkasan-minhaj-as-sunnah-02",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3871,
@@ -4902,7 +5118,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/ringkasan-minhaj-as-sunnah-01"
+      "source": "https://ebooksunnah.com/aqidah/ringkasan-minhaj-as-sunnah-01",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3870,
@@ -4910,7 +5128,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/bantahan-terhadap-jahmiyyah"
+      "source": "https://ebooksunnah.com/aqidah/bantahan-terhadap-jahmiyyah",
+      "checked_at": "2026-11-30",
+      "read_status": "not-found"
     },
     {
       "id": 3869,
@@ -36152,6 +36372,6 @@
       "source": "https://ebooksunnah.com/fiqih/e-book-ramadhan-bersama-nabi"
     }
   ],
-  "last_catalog_check": "2026-11-29",
-  "last_link_sync": "2026-11-29"
+  "last_catalog_check": "2026-11-30",
+  "last_link_sync": "2026-11-30"
 }
