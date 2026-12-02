@@ -3,6 +3,186 @@
   "snapshot": "19 November 2026",
   "books": [
     {
+      "title": "Melipatgandakan Pahala Amalan",
+      "categories": [
+        "Dakwah"
+      ],
+      "source": "https://ebooksunnah.com/dakwah/melipatgandakan-pahala-amalan",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Hijrah Bukan Sekadar Berubah Penampilan",
+      "categories": [
+        "Dakwah"
+      ],
+      "source": "https://ebooksunnah.com/dakwah/hijrah-bukan-sekadar-berubah-penampilan",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Akhlak - dari Khotbah-Khotbah Pilihan Masjid Nabawi",
+      "categories": [
+        "Akhlak"
+      ],
+      "source": "https://ebooksunnah.com/akhlak/akhlak-dari-khotbah-khotbah-pilihan-masjid-nabawi",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Sejarah Bangsa Arab dan Peradabannya di Andalusia",
+      "categories": [
+        "Tarikh"
+      ],
+      "source": "https://ebooksunnah.com/tarikh/sejarah-bangsa-arab-dan-peradabannya-di-andalusia",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Sifat-Sifat Mulia dan Karakteristik Terpilih Nabi Muhammad",
+      "categories": [
+        "Sirah Nabawiyah"
+      ],
+      "source": "https://ebooksunnah.com/sirah-nabawiyah/sifat-sifat-mulia-dan-karakteristik-terpilih-nabi-muhammad",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Ensiklopedia Aliran-Aliran Pemikiran Kontemporer 02",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/ensiklopedia-aliran-aliran-pemikiran-kontemporer-02",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Ensiklopedia Aliran-Aliran Pemikiran Kontemporer 01",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/ensiklopedia-aliran-aliran-pemikiran-kontemporer-01",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Keteguhan di Saat Kematian",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/keteguhan-di-saat-kematian",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Etika Pemimpin dan Politik Kekuasaan",
+      "categories": [
+        "Akhlak"
+      ],
+      "source": "https://ebooksunnah.com/akhlak/etika-pemimpin-dan-politik-kekuasaan",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Ikhlas dan Niat",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/ikhlas-dan-niat",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Penyejuk Mata dengan Mengangkat Kedua Tangan dalam Shalat",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/penyejuk-mata-dengan-mengangkat-kedua-tangan-dalam-shalat",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Sebab yang Mengantarkan kepada Tujuan Mulia",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/sebab-yang-mengantarkan-kepada-tujuan-mulia",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Pengaruh Ilmu",
+      "categories": [
+        "Tholabul Ilmi"
+      ],
+      "source": "https://ebooksunnah.com/tholabul-ilmi/pengaruh-ilmu",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Belum Mulai, Kok Sudah Menyerah?",
+      "categories": [
+        "Dakwah"
+      ],
+      "source": "https://ebooksunnah.com/dakwah/belum-mulai-kok-sudah-menyerah",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Mukjizat-Mukjizat Nabi Muhammad (dari kitab Al-Bidayah wa An-Nihayah)",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/mukjizat-mukjizat-nabi-muhammad-dari-kitab-al-bidayah-wa-an-nihayah",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Kecukupan dalam Ilmu Periwayatan",
+      "categories": [
+        "Hadits"
+      ],
+      "source": "https://ebooksunnah.com/hadits/kecukupan-dalam-ilmu-periwayatan",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Pasal-Pasal tentang Adab dan Akhlak Mulia yang Disyariatkan",
+      "categories": [
+        "Adab"
+      ],
+      "source": "https://ebooksunnah.com/adab/pasal-pasal-tentang-adab-dan-akhlak-mulia-yang-disyariatkan",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Penjelasan Tegas mengenai Hadiah bagi Para Pejabat/Pekerja",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/penjelasan-tegas-mengenai-hadiah-bagi-para-pejabatpekerja",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Al-Zuhd al-Kabir",
+      "categories": [
+        "Dakwah"
+      ],
+      "source": "https://ebooksunnah.com/dakwah/al-zuhd-al-kabir",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Sikap Wara'",
+      "categories": [
+        "Dakwah"
+      ],
+      "source": "https://ebooksunnah.com/dakwah/sikap-wara",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
+    },
+    {
       "title": "Beginilah Orang-Orang Shalih Itu",
       "categories": [
         "Akhlak"
@@ -5542,7 +5722,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/jangan-asal-percaya-jangan-asal-sebar"
+      "source": "https://ebooksunnah.com/dakwah/jangan-asal-percaya-jangan-asal-sebar",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3828,
@@ -5550,7 +5732,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/katakan-tidak-untuk-valentines-day"
+      "source": "https://ebooksunnah.com/dakwah/katakan-tidak-untuk-valentines-day",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3827,
@@ -5558,7 +5742,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/40-dalil-tentang-manhaj-salaf"
+      "source": "https://ebooksunnah.com/aqidah/40-dalil-tentang-manhaj-salaf",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3826,
@@ -5567,7 +5753,9 @@
         "Muslimah & Keluarga",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/benarkah-islam-mengekang-wanita"
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/benarkah-islam-mengekang-wanita",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3824,
@@ -5575,7 +5763,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/makanan-dan-minuman-penghuni-jannah"
+      "source": "https://ebooksunnah.com/dakwah/makanan-dan-minuman-penghuni-jannah",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3823,
@@ -5583,7 +5773,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/menjadi-imam-makmum-yang-nyunnah"
+      "source": "https://ebooksunnah.com/fiqih/menjadi-imam-makmum-yang-nyunnah",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3822,
@@ -5591,7 +5783,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/at-tankil-membongkar-kebatilan-dalam-kitab-tanib-al-kautsari"
+      "source": "https://ebooksunnah.com/dakwah/at-tankil-membongkar-kebatilan-dalam-kitab-tanib-al-kautsari",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3821,
@@ -5599,7 +5793,9 @@
       "categories": [
         "Biografi"
       ],
-      "source": "https://ebooksunnah.com/biografi/tadzkirah-al-huffazh-04"
+      "source": "https://ebooksunnah.com/biografi/tadzkirah-al-huffazh-04",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3820,
@@ -5607,7 +5803,9 @@
       "categories": [
         "Biografi"
       ],
-      "source": "https://ebooksunnah.com/biografi/tadzkirah-al-huffazh-03"
+      "source": "https://ebooksunnah.com/biografi/tadzkirah-al-huffazh-03",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3819,
@@ -5615,7 +5813,9 @@
       "categories": [
         "Biografi"
       ],
-      "source": "https://ebooksunnah.com/biografi/tadzkirah-al-huffazh-02"
+      "source": "https://ebooksunnah.com/biografi/tadzkirah-al-huffazh-02",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3818,
@@ -5623,7 +5823,9 @@
       "categories": [
         "Biografi"
       ],
-      "source": "https://ebooksunnah.com/biografi/tadzkirah-al-huffazh-01"
+      "source": "https://ebooksunnah.com/biografi/tadzkirah-al-huffazh-01",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3817,
@@ -5631,7 +5833,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/walau-sederhana-semoga-mengena"
+      "source": "https://ebooksunnah.com/dakwah/walau-sederhana-semoga-mengena",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3815,
@@ -5640,7 +5844,9 @@
         "Hadits",
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/hadits/arbain-jahannam-sifatnya-siksaannya-penduduknya"
+      "source": "https://ebooksunnah.com/hadits/arbain-jahannam-sifatnya-siksaannya-penduduknya",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3814,
@@ -5648,7 +5854,9 @@
       "categories": [
         "Muslimah & Keluarga"
       ],
-      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/ketika-seorang-wanita-merindu-surga"
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/ketika-seorang-wanita-merindu-surga",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3813,
@@ -5656,7 +5864,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/berburu-faedah-di-tengah-badai-fitnah"
+      "source": "https://ebooksunnah.com/dakwah/berburu-faedah-di-tengah-badai-fitnah",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3812,
@@ -5664,7 +5874,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/mari-mengenal-pembagian-tauhid"
+      "source": "https://ebooksunnah.com/aqidah/mari-mengenal-pembagian-tauhid",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3811,
@@ -5672,7 +5884,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/ketika-dai-tidak-kenal-mubtada-khobar"
+      "source": "https://ebooksunnah.com/dakwah/ketika-dai-tidak-kenal-mubtada-khobar",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3810,
@@ -5680,7 +5894,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/5-pilar-dalam-bekerja"
+      "source": "https://ebooksunnah.com/dakwah/5-pilar-dalam-bekerja",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3809,
@@ -5688,7 +5904,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/mengenal-rosululloh-lebih-dekat"
+      "source": "https://ebooksunnah.com/dakwah/mengenal-rosululloh-lebih-dekat",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3808,
@@ -5697,7 +5915,9 @@
         "Biografi",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-abdullah-bin-masud-radhiyallahu-anhu"
+      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-abdullah-bin-masud-radhiyallahu-anhu",
+      "checked_at": "2026-12-02",
+      "read_status": "not-found"
     },
     {
       "id": 3807,
@@ -36452,6 +36672,6 @@
       "source": "https://ebooksunnah.com/fiqih/e-book-ramadhan-bersama-nabi"
     }
   ],
-  "last_catalog_check": "2026-12-01",
-  "last_link_sync": "2026-12-01"
+  "last_catalog_check": "2026-12-02",
+  "last_link_sync": "2026-12-02"
 }
