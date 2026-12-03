@@ -3,6 +3,42 @@
   "snapshot": "19 November 2026",
   "books": [
     {
+      "title": "Membully di Sekolah dalam Sorotan Syariat",
+      "categories": [
+        "Dakwah"
+      ],
+      "source": "https://ebooksunnah.com/dakwah/membully-di-sekolah-dalam-sorotan-syariat",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Satu Nyawa Dibunuh Banyak Orang",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/satu-nyawa-dibunuh-banyak-orang",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Agama Ini Tidak Dibangun Di Atas Perasaan",
+      "categories": [
+        "Dakwah"
+      ],
+      "source": "https://ebooksunnah.com/dakwah/agama-ini-tidak-dibangun-di-atas-perasaan",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Jangan Mempertaruhkan Akidah Demi Tradisi",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/jangan-mempertaruhkan-akidah-demi-tradisi",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
+    },
+    {
       "title": "Melipatgandakan Pahala Amalan",
       "categories": [
         "Dakwah"
@@ -2006,7 +2042,7 @@
         "Muslimah & Keluarga"
       ],
       "source": "https://ebooksunnah.com/muslimah-dan-keluarga/untuk-suamiku",
-      "checked_at": "2026-11-26",
+      "checked_at": "2026-12-03",
       "read_status": "not-found"
     },
     {
@@ -5926,7 +5962,9 @@
         "Aqidah",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/19-syubhat-tentang-perayaan-maulid-nabi-dan-bantahannya"
+      "source": "https://ebooksunnah.com/aqidah/19-syubhat-tentang-perayaan-maulid-nabi-dan-bantahannya",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3806,
@@ -5934,7 +5972,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/laksana-intan-yang-bertebaran"
+      "source": "https://ebooksunnah.com/dakwah/laksana-intan-yang-bertebaran",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3805,
@@ -5942,7 +5982,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/membangkitkan-semangat-orang-orang-berakal-untuk-meneladani-pemimpin-kaum-muhajirin-dan-anshar"
+      "source": "https://ebooksunnah.com/dakwah/membangkitkan-semangat-orang-orang-berakal-untuk-meneladani-pemimpin-kaum-muhajirin-dan-anshar",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3804,
@@ -5950,7 +5992,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/politik-syariat-kajian-tentang-ketatanegaraan-hubungan-luar-negeri-dan-keuangan"
+      "source": "https://ebooksunnah.com/dakwah/politik-syariat-kajian-tentang-ketatanegaraan-hubungan-luar-negeri-dan-keuangan",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3803,
@@ -5958,7 +6002,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/tawakal-dan-ikhtiar"
+      "source": "https://ebooksunnah.com/dakwah/tawakal-dan-ikhtiar",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3802,
@@ -5966,7 +6012,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/ketika-ilmu-jangan-sampai-berubah-menjadi-komoditas"
+      "source": "https://ebooksunnah.com/dakwah/ketika-ilmu-jangan-sampai-berubah-menjadi-komoditas",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3801,
@@ -5974,7 +6022,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/menjawab-syubhat-pembela-kajian-berbayar"
+      "source": "https://ebooksunnah.com/dakwah/menjawab-syubhat-pembela-kajian-berbayar",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3800,
@@ -5982,7 +6032,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/fenomena-dakwah-di-hotel-versus-dakwah-di-masjid"
+      "source": "https://ebooksunnah.com/dakwah/fenomena-dakwah-di-hotel-versus-dakwah-di-masjid",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3799,
@@ -5990,7 +6042,9 @@
       "categories": [
         "Al-Quran Al-Karim"
       ],
-      "source": "https://ebooksunnah.com/al-quran-al-karim/tarjamah-suroh-al-isroo-tafsir-muyassar"
+      "source": "https://ebooksunnah.com/al-quran-al-karim/tarjamah-suroh-al-isroo-tafsir-muyassar",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3798,
@@ -5998,7 +6052,9 @@
       "categories": [
         "Hadits"
       ],
-      "source": "https://ebooksunnah.com/hadits/hadyus-sari-pembukaan-fathul-bari"
+      "source": "https://ebooksunnah.com/hadits/hadyus-sari-pembukaan-fathul-bari",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3797,
@@ -6006,7 +6062,9 @@
       "categories": [
         "Hadits"
       ],
-      "source": "https://ebooksunnah.com/hadits/arbain-kepribadian-islami"
+      "source": "https://ebooksunnah.com/hadits/arbain-kepribadian-islami",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3796,
@@ -6015,7 +6073,9 @@
         "Biografi",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-salman-al-farisi-radhiyallahu-anhu"
+      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-salman-al-farisi-radhiyallahu-anhu",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3795,
@@ -6023,7 +6083,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/faedah-dari-berbagai-arah"
+      "source": "https://ebooksunnah.com/dakwah/faedah-dari-berbagai-arah",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3794,
@@ -6031,7 +6093,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/kitab-neraka"
+      "source": "https://ebooksunnah.com/aqidah/kitab-neraka",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3793,
@@ -6039,7 +6103,9 @@
       "categories": [
         "Al-Quran Al-Karim"
       ],
-      "source": "https://ebooksunnah.com/al-quran-al-karim/tarjamah-suroh-al-anbiya-tafsir-muyassar"
+      "source": "https://ebooksunnah.com/al-quran-al-karim/tarjamah-suroh-al-anbiya-tafsir-muyassar",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3792,
@@ -6048,7 +6114,9 @@
         "Tarikh",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/tarikh/ensiklopedia-cermin-dua-tanah-suci-dan-jazirah-arab-05"
+      "source": "https://ebooksunnah.com/tarikh/ensiklopedia-cermin-dua-tanah-suci-dan-jazirah-arab-05",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3791,
@@ -6057,7 +6125,9 @@
         "Tarikh",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/tarikh/ensiklopedia-cermin-dua-tanah-suci-dan-jazirah-arab-04"
+      "source": "https://ebooksunnah.com/tarikh/ensiklopedia-cermin-dua-tanah-suci-dan-jazirah-arab-04",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3790,
@@ -6066,7 +6136,9 @@
         "Tarikh",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/tarikh/ensiklopedia-cermin-dua-tanah-suci-dan-jazirah-arab-03"
+      "source": "https://ebooksunnah.com/tarikh/ensiklopedia-cermin-dua-tanah-suci-dan-jazirah-arab-03",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3789,
@@ -6075,7 +6147,9 @@
         "Tarikh",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/tarikh/ensiklopedia-cermin-dua-tanah-suci-dan-jazirah-arab-02"
+      "source": "https://ebooksunnah.com/tarikh/ensiklopedia-cermin-dua-tanah-suci-dan-jazirah-arab-02",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3788,
@@ -6084,7 +6158,9 @@
         "Tarikh",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/tarikh/ensiklopedia-cermin-dua-tanah-suci-dan-jazirah-arab-01"
+      "source": "https://ebooksunnah.com/tarikh/ensiklopedia-cermin-dua-tanah-suci-dan-jazirah-arab-01",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3787,
@@ -6092,7 +6168,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/menghitung-dosa-menutup-jalan-demi-hajatan"
+      "source": "https://ebooksunnah.com/dakwah/menghitung-dosa-menutup-jalan-demi-hajatan",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3786,
@@ -6101,7 +6179,9 @@
         "Biografi",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-abu-darda-radhiyallahu-anhu"
+      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-abu-darda-radhiyallahu-anhu",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3785,
@@ -6110,7 +6190,9 @@
         "Biografi",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-ali-bin-abi-thalib-radhiyallahu-anhu"
+      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-ali-bin-abi-thalib-radhiyallahu-anhu",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3784,
@@ -6118,7 +6200,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/saat-tiktok-menjadi-khomr-merusak-akal-dan-moral"
+      "source": "https://ebooksunnah.com/dakwah/saat-tiktok-menjadi-khomr-merusak-akal-dan-moral",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3783,
@@ -6126,7 +6210,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/fiqih-bersholawat-kepada-nabi"
+      "source": "https://ebooksunnah.com/fiqih/fiqih-bersholawat-kepada-nabi",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3782,
@@ -6135,7 +6221,9 @@
         "Biografi",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-umar-bin-al-khaththab-radhiyallahu-anhu"
+      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-umar-bin-al-khaththab-radhiyallahu-anhu",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3781,
@@ -6143,7 +6231,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/5-kunci-ghoib-yang-hanya-diketahui-alloh"
+      "source": "https://ebooksunnah.com/aqidah/5-kunci-ghoib-yang-hanya-diketahui-alloh",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3780,
@@ -6151,7 +6241,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/alloh-maha-mendengar-dan-bantahan-atas-kaum-yang-menyimpang"
+      "source": "https://ebooksunnah.com/aqidah/alloh-maha-mendengar-dan-bantahan-atas-kaum-yang-menyimpang",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3779,
@@ -6160,7 +6252,9 @@
         "Biografi",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-asy-syaikh-abdul-muhsin-al-abbad-hafizhahullah"
+      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-asy-syaikh-abdul-muhsin-al-abbad-hafizhahullah",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3778,
@@ -6169,7 +6263,9 @@
         "Aqidah",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/perayaan-maulid-nabi-sejarah-kemunculan-dan-tinjauan-syariat"
+      "source": "https://ebooksunnah.com/aqidah/perayaan-maulid-nabi-sejarah-kemunculan-dan-tinjauan-syariat",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3777,
@@ -6178,7 +6274,9 @@
         "Aqidah",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/mengapa-peringatan-maulid-nabi-shallallahu-alaihi-wasallam-disebut-bidah"
+      "source": "https://ebooksunnah.com/aqidah/mengapa-peringatan-maulid-nabi-shallallahu-alaihi-wasallam-disebut-bidah",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3776,
@@ -6186,7 +6284,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/wasiat-wasiat-berharga-nabi-tercinta"
+      "source": "https://ebooksunnah.com/dakwah/wasiat-wasiat-berharga-nabi-tercinta",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3775,
@@ -6194,7 +6294,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/wasiat-emas-imam-asy-syafii"
+      "source": "https://ebooksunnah.com/dakwah/wasiat-emas-imam-asy-syafii",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3774,
@@ -6202,7 +6304,9 @@
       "categories": [
         "Tholabul Ilmi"
       ],
-      "source": "https://ebooksunnah.com/tholabul-ilmi/untukmu-wahai-penuntut-ilmu-97xqrj"
+      "source": "https://ebooksunnah.com/tholabul-ilmi/untukmu-wahai-penuntut-ilmu-97xqrj",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3773,
@@ -6210,7 +6314,9 @@
       "categories": [
         "Biografi"
       ],
-      "source": "https://ebooksunnah.com/biografi/syaikhuna-aunur-rafiq-bin-ghufron-bin-hamdani-biografi-teladan-dan-kenangan"
+      "source": "https://ebooksunnah.com/biografi/syaikhuna-aunur-rafiq-bin-ghufron-bin-hamdani-biografi-teladan-dan-kenangan",
+      "checked_at": "2026-12-03",
+      "read_status": "not-found"
     },
     {
       "id": 3772,
@@ -36672,6 +36778,6 @@
       "source": "https://ebooksunnah.com/fiqih/e-book-ramadhan-bersama-nabi"
     }
   ],
-  "last_catalog_check": "2026-12-02",
-  "last_link_sync": "2026-12-02"
+  "last_catalog_check": "2026-12-03",
+  "last_link_sync": "2026-12-03"
 }
