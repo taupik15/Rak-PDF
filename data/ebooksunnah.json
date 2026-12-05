@@ -3,6 +3,42 @@
   "snapshot": "19 November 2026",
   "books": [
     {
+      "title": "Taisir Karimirrahman fi Tafsir Kalamil Mannan (Surah Ali ‘Imran & Surah An-Nisa)",
+      "categories": [
+        "Al-Quran Al-Karim"
+      ],
+      "source": "https://ebooksunnah.com/al-quran-al-karim/taisir-karimirrahman-fi-tafsir-kalamil-mannan-surah-ali-imran-surah-an-nisa",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Taisir Karimirrahman fi Tafsir Kalamil Mannan (Surah Al-Fatihah & Surah Al-Baqarah)",
+      "categories": [
+        "Al-Quran Al-Karim"
+      ],
+      "source": "https://ebooksunnah.com/al-quran-al-karim/taisir-karimirrahman-fi-tafsir-kalamil-mannan-surah-al-fatihah-surah-al-baqarah",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Taisir Karimirrahman fi Tafsir Kalamil Mannan (Surah Yasin - Surah Az-Zumar)",
+      "categories": [
+        "Al-Quran Al-Karim"
+      ],
+      "source": "https://ebooksunnah.com/al-quran-al-karim/taisir-karimirrahman-fi-tafsir-kalamil-mannan-surah-yasin-surah-az-zumar",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Untaian Nasihat & Faidah Ilmiyyah",
+      "categories": [
+        "Dakwah"
+      ],
+      "source": "https://ebooksunnah.com/dakwah/untaian-nasihat-faidah-ilmiyyah",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
+    },
+    {
       "title": "Membully di Sekolah dalam Sorotan Syariat",
       "categories": [
         "Dakwah"
@@ -6324,7 +6360,9 @@
       "categories": [
         "Al-Quran Al-Karim"
       ],
-      "source": "https://ebooksunnah.com/al-quran-al-karim/ringkasan-tafsir-surat-al-fatihah"
+      "source": "https://ebooksunnah.com/al-quran-al-karim/ringkasan-tafsir-surat-al-fatihah",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3771,
@@ -6332,7 +6370,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/kiat-menggapai-hidup-berkah"
+      "source": "https://ebooksunnah.com/dakwah/kiat-menggapai-hidup-berkah",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3770,
@@ -6340,7 +6380,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/hak-hak-nabi-muhammad"
+      "source": "https://ebooksunnah.com/aqidah/hak-hak-nabi-muhammad",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3769,
@@ -6348,7 +6390,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/beginilah-aqidah-imam-asy-syafii"
+      "source": "https://ebooksunnah.com/aqidah/beginilah-aqidah-imam-asy-syafii",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3768,
@@ -6356,7 +6400,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/agar-hijrahmu-tidak-macet-di-tengah-jalan"
+      "source": "https://ebooksunnah.com/dakwah/agar-hijrahmu-tidak-macet-di-tengah-jalan",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3767,
@@ -6364,7 +6410,9 @@
       "categories": [
         "Muslimah & Keluarga"
       ],
-      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/10-dosa-besar-pasutri"
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/10-dosa-besar-pasutri",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3766,
@@ -6372,7 +6420,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/satu-kalimat-yang-mungkin-bisa-mengubah-hidupmu"
+      "source": "https://ebooksunnah.com/dakwah/satu-kalimat-yang-mungkin-bisa-mengubah-hidupmu",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3765,
@@ -6380,7 +6430,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/menyikapi-dunia-yang-fana"
+      "source": "https://ebooksunnah.com/dakwah/menyikapi-dunia-yang-fana",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3764,
@@ -6388,7 +6440,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/pengantar-ilmu-fiqih"
+      "source": "https://ebooksunnah.com/fiqih/pengantar-ilmu-fiqih",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3763,
@@ -6396,7 +6450,9 @@
       "categories": [
         "Tholabul Ilmi"
       ],
-      "source": "https://ebooksunnah.com/tholabul-ilmi/berbagai-kutipan-pilihan-pewaris-para-nabi"
+      "source": "https://ebooksunnah.com/tholabul-ilmi/berbagai-kutipan-pilihan-pewaris-para-nabi",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3762,
@@ -6406,7 +6462,9 @@
         "Muslimah & Keluarga",
         "Tholabul Ilmi"
       ],
-      "source": "https://ebooksunnah.com/dakwah/nasihat-tentang-hijab-dan-menjaga-sifat-hisymah-malu-yang-menjaga-kesucian-muslimah-ditujukan-untuk-para-pendakwah-ustaz-dan-pimpinan-pesantren-yang-membina-santri-putri"
+      "source": "https://ebooksunnah.com/dakwah/nasihat-tentang-hijab-dan-menjaga-sifat-hisymah-malu-yang-menjaga-kesucian-muslimah-ditujukan-untuk-para-pendakwah-ustaz-dan-pimpinan-pesantren-yang-membina-santri-putri",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3761,
@@ -6414,7 +6472,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/walau-singkat-semoga-bermanfaat"
+      "source": "https://ebooksunnah.com/dakwah/walau-singkat-semoga-bermanfaat",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3760,
@@ -6422,7 +6482,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/manasik-umrah-tata-cara-berumrah"
+      "source": "https://ebooksunnah.com/fiqih/manasik-umrah-tata-cara-berumrah",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3759,
@@ -6431,7 +6493,9 @@
         "Biografi",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-asy-syaikh-muqbil-bin-hadi-rahimahullah"
+      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-asy-syaikh-muqbil-bin-hadi-rahimahullah",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3758,
@@ -6439,7 +6503,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/taburan-mutiara-indah-para-ulama"
+      "source": "https://ebooksunnah.com/dakwah/taburan-mutiara-indah-para-ulama",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3757,
@@ -6448,7 +6514,9 @@
         "Fiqih",
         "Muslimah & Keluarga"
       ],
-      "source": "https://ebooksunnah.com/fiqih/tarjih-dari-fiqih-kewanitaan"
+      "source": "https://ebooksunnah.com/fiqih/tarjih-dari-fiqih-kewanitaan",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3756,
@@ -6457,7 +6525,9 @@
         "Biografi",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-asy-syaikh-abdul-aziz-bin-baz-rahimahullah"
+      "source": "https://ebooksunnah.com/biografi/sejenak-bersama-asy-syaikh-abdul-aziz-bin-baz-rahimahullah",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3755,
@@ -6465,7 +6535,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/untukumu-yang-masih-meninggalkan-shalat"
+      "source": "https://ebooksunnah.com/dakwah/untukumu-yang-masih-meninggalkan-shalat",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3754,
@@ -6473,7 +6545,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/terhina-karena-hutang"
+      "source": "https://ebooksunnah.com/dakwah/terhina-karena-hutang",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3753,
@@ -6482,7 +6556,9 @@
         "Fiqih",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/fiqih/kota-madinah-dan-tata-cara-berziarah-di-dalamnya"
+      "source": "https://ebooksunnah.com/fiqih/kota-madinah-dan-tata-cara-berziarah-di-dalamnya",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3752,
@@ -6490,7 +6566,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/buku-saku-untuk-hati"
+      "source": "https://ebooksunnah.com/dakwah/buku-saku-untuk-hati",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3751,
@@ -6498,7 +6576,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/sejenak-bersama-syaikhul-islam-ibnu-taimiyah"
+      "source": "https://ebooksunnah.com/dakwah/sejenak-bersama-syaikhul-islam-ibnu-taimiyah",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3750,
@@ -6506,7 +6586,9 @@
       "categories": [
         "Hadits"
       ],
-      "source": "https://ebooksunnah.com/hadits/100-hadits-untuk-dihafal-juz-3-of-3"
+      "source": "https://ebooksunnah.com/hadits/100-hadits-untuk-dihafal-juz-3-of-3",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3749,
@@ -6514,7 +6596,9 @@
       "categories": [
         "Hadits"
       ],
-      "source": "https://ebooksunnah.com/hadits/100-hadits-untuk-dihafal-juz-2-of-3"
+      "source": "https://ebooksunnah.com/hadits/100-hadits-untuk-dihafal-juz-2-of-3",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3748,
@@ -6522,7 +6606,9 @@
       "categories": [
         "Hadits"
       ],
-      "source": "https://ebooksunnah.com/hadits/100-hadits-untuk-dihafal-juz-1-of-3"
+      "source": "https://ebooksunnah.com/hadits/100-hadits-untuk-dihafal-juz-1-of-3",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3747,
@@ -6530,7 +6616,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/al-fiqhul-akbar-aqidah-imam-abu-hanifah-150-h"
+      "source": "https://ebooksunnah.com/aqidah/al-fiqhul-akbar-aqidah-imam-abu-hanifah-150-h",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3746,
@@ -6538,7 +6626,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/bacaan-ringan-untuk-saudara-seiman"
+      "source": "https://ebooksunnah.com/dakwah/bacaan-ringan-untuk-saudara-seiman",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3745,
@@ -6546,7 +6636,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/manasik-haji-dan-umrah-serta-tuntunan-ziarah-yang-disyariatkan"
+      "source": "https://ebooksunnah.com/fiqih/manasik-haji-dan-umrah-serta-tuntunan-ziarah-yang-disyariatkan",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3744,
@@ -6554,7 +6646,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/kesesatan-khomeini-di-bumi-dua-tanah-suci"
+      "source": "https://ebooksunnah.com/aqidah/kesesatan-khomeini-di-bumi-dua-tanah-suci",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3743,
@@ -6562,7 +6656,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/risalah-dalam-menetapkan-al-istiwa-dan-al-fauqiyyah"
+      "source": "https://ebooksunnah.com/aqidah/risalah-dalam-menetapkan-al-istiwa-dan-al-fauqiyyah",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3742,
@@ -6570,7 +6666,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/pandangan-sufi-terhadap-rukun-iman"
+      "source": "https://ebooksunnah.com/aqidah/pandangan-sufi-terhadap-rukun-iman",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3741,
@@ -6578,7 +6676,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/sejenak-bersama-al-imam-ibnul-qayyim"
+      "source": "https://ebooksunnah.com/dakwah/sejenak-bersama-al-imam-ibnul-qayyim",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3740,
@@ -6588,7 +6688,9 @@
         "Sirah Nabawiyah",
         "Tarikh"
       ],
-      "source": "https://ebooksunnah.com/bahan-ajar/silsilah-ilmu-syari-dan-bahasa-arab-silabus-sirah"
+      "source": "https://ebooksunnah.com/bahan-ajar/silsilah-ilmu-syari-dan-bahasa-arab-silabus-sirah",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3739,
@@ -6597,7 +6699,9 @@
         "Bahan Ajar",
         "Hadits"
       ],
-      "source": "https://ebooksunnah.com/bahan-ajar/silsilah-ilmu-syari-dan-bahasa-arab-silabus-hadits"
+      "source": "https://ebooksunnah.com/bahan-ajar/silsilah-ilmu-syari-dan-bahasa-arab-silabus-hadits",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3738,
@@ -6606,7 +6710,9 @@
         "Bahan Ajar",
         "Al-Quran Al-Karim"
       ],
-      "source": "https://ebooksunnah.com/bahan-ajar/silsilah-ilmu-syari-dan-bahasa-arab-silabus-tafsir-juz-amma"
+      "source": "https://ebooksunnah.com/bahan-ajar/silsilah-ilmu-syari-dan-bahasa-arab-silabus-tafsir-juz-amma",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3737,
@@ -6615,7 +6721,9 @@
         "Bahan Ajar",
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/bahan-ajar/silsilah-ilmu-syari-dan-bahasa-arab-silabus-fikih"
+      "source": "https://ebooksunnah.com/bahan-ajar/silsilah-ilmu-syari-dan-bahasa-arab-silabus-fikih",
+      "checked_at": "2026-12-05",
+      "read_status": "not-found"
     },
     {
       "id": 3736,
@@ -36778,6 +36886,6 @@
       "source": "https://ebooksunnah.com/fiqih/e-book-ramadhan-bersama-nabi"
     }
   ],
-  "last_catalog_check": "2026-12-03",
-  "last_link_sync": "2026-12-03"
+  "last_catalog_check": "2026-12-05",
+  "last_link_sync": "2026-12-05"
 }
