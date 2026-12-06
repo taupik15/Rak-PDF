@@ -3,6 +3,186 @@
   "snapshot": "19 November 2026",
   "books": [
     {
+      "title": "Ateisme (Al-Ilḥād): Definisi, Klasifikasi, Sebab Kemunculan, Bahaya, Dalil-Dalil Adanya Tuhan, serta Bantahan Ilmiah atas Syubhat-Syubhat Kaum Ateis Modern",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/ateisme-al-ild-definisi-klasifikasi-sebab-kemunculan-bahaya-dalil-dalil-adanya-tuhan-serta-bantahan-ilmiah-atas-syubhat-syubhat-kaum-ateis-modern",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Kitab Al-Umm 08",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/kitab-al-umm-08",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Kitab Al-Umm 07",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/kitab-al-umm-07",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Kitab Al-Umm 06",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/kitab-al-umm-06",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Kitab Al-Umm 05",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/kitab-al-umm-05",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Kitab Al-Umm 04",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/kitab-al-umm-04",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Kitab Al-Umm 03",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/kitab-al-umm-03",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Kitab Al-Umm 02",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/kitab-al-umm-02",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Kitab Al-Umm 01",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/kitab-al-umm-01",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Tetaplah Istiqamah, Meski Harus Berjalan Sendirian",
+      "categories": [
+        "Dakwah"
+      ],
+      "source": "https://ebooksunnah.com/dakwah/tetaplah-istiqamah-meski-harus-berjalan-sendirian",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Ar-Risalah",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/ar-risalah",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Perbedaan di Antara Golongan-Golongan dan Penjelasan tentang Golongan yang Selamat",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/perbedaan-di-antara-golongan-golongan-dan-penjelasan-tentang-golongan-yang-selamat",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Pengantar Studi Aliran dan Mazhab Fikih",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/pengantar-studi-aliran-dan-mazhab-fikih",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Ensiklopedia Industri Halal 03",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/ensiklopedia-industri-halal-03",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Ensiklopedia Industri Halal 02",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/ensiklopedia-industri-halal-02",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Ensiklopedia Industri Halal 01",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/ensiklopedia-industri-halal-01",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Umat di Antara Dua Sunnatullah: Ujian dan Amal",
+      "categories": [
+        "Dakwah"
+      ],
+      "source": "https://ebooksunnah.com/dakwah/umat-di-antara-dua-sunnatullah-ujian-dan-amal",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Ringkasan Kitab Al-I'tisham karya Imam Asy-Syathibi",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/ringkasan-kitab-al-itisham-karya-imam-asy-syathibi",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Pilihan dari Kitab-kitab Syaikhul Islam Ibnu Taimiyah",
+      "categories": [
+        "Dakwah"
+      ],
+      "source": "https://ebooksunnah.com/dakwah/pilihan-dari-kitab-kitab-syaikhul-islam-ibnu-taimiyah",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Sikap Pertengahan dan Seimbang bahwa Kekufuran Terjadi karena Ucapan, Perbuatan, atau Keyakinan",
+      "categories": [
+        "Manhaj"
+      ],
+      "source": "https://ebooksunnah.com/manhaj/sikap-pertengahan-dan-seimbang-bahwa-kekufuran-terjadi-karena-ucapan-perbuatan-atau-keyakinan",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
+    },
+    {
       "title": "Taisir Karimirrahman fi Tafsir Kalamil Mannan (Surah Ali ‘Imran & Surah An-Nisa)",
       "categories": [
         "Al-Quran Al-Karim"
@@ -6733,7 +6913,9 @@
         "Adab",
         "Akhlak"
       ],
-      "source": "https://ebooksunnah.com/bahan-ajar/silsilah-ilmu-syari-dan-bahasa-arab-silabus-akhlak"
+      "source": "https://ebooksunnah.com/bahan-ajar/silsilah-ilmu-syari-dan-bahasa-arab-silabus-akhlak",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3735,
@@ -6742,7 +6924,9 @@
         "Bahan Ajar",
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/bahan-ajar/silsilah-ilmu-syari-dan-bahasa-arab-silabus-akidah"
+      "source": "https://ebooksunnah.com/bahan-ajar/silsilah-ilmu-syari-dan-bahasa-arab-silabus-akidah",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3734,
@@ -6750,7 +6934,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/satu-lembar-dua-faedah"
+      "source": "https://ebooksunnah.com/dakwah/satu-lembar-dua-faedah",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3733,
@@ -6758,7 +6944,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/kritikan-atas-qoshidah-burdah-karya-al-bushiri-696-h-dan-syair-syairnya"
+      "source": "https://ebooksunnah.com/dakwah/kritikan-atas-qoshidah-burdah-karya-al-bushiri-696-h-dan-syair-syairnya",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3732,
@@ -6766,7 +6954,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/walau-ringkas-semoga-membekas"
+      "source": "https://ebooksunnah.com/dakwah/walau-ringkas-semoga-membekas",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3731,
@@ -6774,7 +6964,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/syubhat-maulid-nabi-beserta-bantahannya"
+      "source": "https://ebooksunnah.com/aqidah/syubhat-maulid-nabi-beserta-bantahannya",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3730,
@@ -6782,7 +6974,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/terjemah-aqidatul-awam-dan-syarahnya"
+      "source": "https://ebooksunnah.com/aqidah/terjemah-aqidatul-awam-dan-syarahnya",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3729,
@@ -6790,7 +6984,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/boleh-buka-halaman-mana-saja"
+      "source": "https://ebooksunnah.com/dakwah/boleh-buka-halaman-mana-saja",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3728,
@@ -6798,7 +6994,9 @@
       "categories": [
         "Khutbah"
       ],
-      "source": "https://ebooksunnah.com/khutbah/menjadi-pribadi-pemaaf"
+      "source": "https://ebooksunnah.com/khutbah/menjadi-pribadi-pemaaf",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3727,
@@ -6806,7 +7004,9 @@
       "categories": [
         "Tholabul Ilmi"
       ],
-      "source": "https://ebooksunnah.com/tholabul-ilmi/pertemuan-ke-5-serial-kajian-kitab-khulashah-tazhimil-ilmi-20-kiat-mengagungkan-ilmu"
+      "source": "https://ebooksunnah.com/tholabul-ilmi/pertemuan-ke-5-serial-kajian-kitab-khulashah-tazhimil-ilmi-20-kiat-mengagungkan-ilmu",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3726,
@@ -6814,7 +7014,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/baca-sebentar-renungkan-lebih-lama"
+      "source": "https://ebooksunnah.com/dakwah/baca-sebentar-renungkan-lebih-lama",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3725,
@@ -6822,7 +7024,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/aqidah-imam-asy-syafii-204-h"
+      "source": "https://ebooksunnah.com/aqidah/aqidah-imam-asy-syafii-204-h",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3724,
@@ -6830,7 +7034,9 @@
       "categories": [
         "Al-Quran Al-Karim"
       ],
-      "source": "https://ebooksunnah.com/al-quran-al-karim/tarjamah-suroh-yusuf-tafsir-muyassar"
+      "source": "https://ebooksunnah.com/al-quran-al-karim/tarjamah-suroh-yusuf-tafsir-muyassar",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3723,
@@ -6838,7 +7044,9 @@
       "categories": [
         "Al-Quran Al-Karim"
       ],
-      "source": "https://ebooksunnah.com/al-quran-al-karim/tarjamah-suroh-an-nahl-tafsir-muyassar"
+      "source": "https://ebooksunnah.com/al-quran-al-karim/tarjamah-suroh-an-nahl-tafsir-muyassar",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3722,
@@ -6846,7 +7054,9 @@
       "categories": [
         "Biografi"
       ],
-      "source": "https://ebooksunnah.com/biografi/keutamaan-utsman-bin-affan-35-h"
+      "source": "https://ebooksunnah.com/biografi/keutamaan-utsman-bin-affan-35-h",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3721,
@@ -6854,7 +7064,9 @@
       "categories": [
         "Al-Quran Al-Karim"
       ],
-      "source": "https://ebooksunnah.com/al-quran-al-karim/keistimewaan-2-ayat-terakhir-surat-al-baqarah"
+      "source": "https://ebooksunnah.com/al-quran-al-karim/keistimewaan-2-ayat-terakhir-surat-al-baqarah",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3720,
@@ -6862,7 +7074,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/pro-kontra-imunisasi-dan-vaksinasi"
+      "source": "https://ebooksunnah.com/dakwah/pro-kontra-imunisasi-dan-vaksinasi",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3719,
@@ -6870,7 +7084,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/tidak-harus-dibaca-berurutan"
+      "source": "https://ebooksunnah.com/dakwah/tidak-harus-dibaca-berurutan",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3718,
@@ -6878,7 +7094,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/perayaan-maulid-nabi-dalam-perspektif-islam"
+      "source": "https://ebooksunnah.com/aqidah/perayaan-maulid-nabi-dalam-perspektif-islam",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3717,
@@ -6886,7 +7104,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/kumpulan-bala-tentara-dan-benteng-untuk-menghadapi-ibnu-asakir"
+      "source": "https://ebooksunnah.com/aqidah/kumpulan-bala-tentara-dan-benteng-untuk-menghadapi-ibnu-asakir",
+      "checked_at": "2026-12-06",
+      "read_status": "not-found"
     },
     {
       "id": 3716,
@@ -36886,6 +37106,6 @@
       "source": "https://ebooksunnah.com/fiqih/e-book-ramadhan-bersama-nabi"
     }
   ],
-  "last_catalog_check": "2026-12-05",
-  "last_link_sync": "2026-12-05"
+  "last_catalog_check": "2026-12-06",
+  "last_link_sync": "2026-12-06"
 }
