@@ -3,6 +3,78 @@
   "snapshot": "19 November 2026",
   "books": [
     {
+      "title": "Metode-Metode Penetapan Hukum dalam Kebijakan Syariat",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/metode-metode-penetapan-hukum-dalam-kebijakan-syariat",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Penjelasan Hukum-Hukum dalam Mengatur Urusan Umat Islam",
+      "categories": [
+        "Fiqih"
+      ],
+      "source": "https://ebooksunnah.com/fiqih/penjelasan-hukum-hukum-dalam-mengatur-urusan-umat-islam",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Untaian Mutiara Akhlak dalam Politik Raja-Raja",
+      "categories": [
+        "Akhlak"
+      ],
+      "source": "https://ebooksunnah.com/akhlak/untaian-mutiara-akhlak-dalam-politik-raja-raja",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
+    },
+    {
+      "title": "'Uyun al-Akhbar 04 - Mata Air Berita-Berita",
+      "categories": [
+        "Tarikh"
+      ],
+      "source": "https://ebooksunnah.com/tarikh/uyun-al-akhbar-04-mata-air-berita-berita",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
+    },
+    {
+      "title": "'Uyun al-Akhbar 03 - Mata Air Berita-Berita",
+      "categories": [
+        "Tarikh"
+      ],
+      "source": "https://ebooksunnah.com/tarikh/uyun-al-akhbar-03-mata-air-berita-berita",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
+    },
+    {
+      "title": "'Uyun al-Akhbar 02 - Mata Air Berita-Berita",
+      "categories": [
+        "Tarikh"
+      ],
+      "source": "https://ebooksunnah.com/tarikh/uyun-al-akhbar-02-mata-air-berita-berita",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
+    },
+    {
+      "title": "'Uyun al-Akhbar 01 - Mata Air Berita-Berita",
+      "categories": [
+        "Tarikh"
+      ],
+      "source": "https://ebooksunnah.com/tarikh/uyun-al-akhbar-01-mata-air-berita-berita",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Penakwilan Hadis-Hadis yang Tampak Bertentangan",
+      "categories": [
+        "Hadits"
+      ],
+      "source": "https://ebooksunnah.com/hadits/penakwilan-hadis-hadis-yang-tampak-bertentangan",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
+    },
+    {
       "title": "Ateisme (Al-Ilḥād): Definisi, Klasifikasi, Sebab Kemunculan, Bahaya, Dalil-Dalil Adanya Tuhan, serta Bantahan Ilmiah atas Syubhat-Syubhat Kaum Ateis Modern",
       "categories": [
         "Aqidah"
@@ -7523,7 +7595,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/7-cara-menjaga-keikhlasan"
+      "source": "https://ebooksunnah.com/dakwah/7-cara-menjaga-keikhlasan",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3675,
@@ -7531,7 +7605,9 @@
       "categories": [
         "Fadhilah"
       ],
-      "source": "https://ebooksunnah.com/fadhilah/ada-surga-di-balik-subuh-dan-ashar"
+      "source": "https://ebooksunnah.com/fadhilah/ada-surga-di-balik-subuh-dan-ashar",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3674,
@@ -7539,7 +7615,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/mudah-memahami-fiqih-aqiqah"
+      "source": "https://ebooksunnah.com/fiqih/mudah-memahami-fiqih-aqiqah",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3673,
@@ -7547,7 +7625,9 @@
       "categories": [
         "Muslimah & Keluarga"
       ],
-      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/nasihat-untuk-ayah-bunda-yang-galak-kepada-anak"
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/nasihat-untuk-ayah-bunda-yang-galak-kepada-anak",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3672,
@@ -7555,7 +7635,9 @@
       "categories": [
         "Hadits"
       ],
-      "source": "https://ebooksunnah.com/hadits/arbain-keutamaan-umar-bin-al-khottob-23-h"
+      "source": "https://ebooksunnah.com/hadits/arbain-keutamaan-umar-bin-al-khottob-23-h",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3671,
@@ -7563,7 +7645,9 @@
       "categories": [
         "Tarikh"
       ],
-      "source": "https://ebooksunnah.com/tarikh/perjalanan-ibnu-fadhlan-ke-negeri-turki-rusia-dan-slavia"
+      "source": "https://ebooksunnah.com/tarikh/perjalanan-ibnu-fadhlan-ke-negeri-turki-rusia-dan-slavia",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3670,
@@ -7571,7 +7655,9 @@
       "categories": [
         "Al-Quran Al-Karim"
       ],
-      "source": "https://ebooksunnah.com/al-quran-al-karim/al-iklil"
+      "source": "https://ebooksunnah.com/al-quran-al-karim/al-iklil",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3669,
@@ -7579,7 +7665,9 @@
       "categories": [
         "Tarikh"
       ],
-      "source": "https://ebooksunnah.com/tarikh/penaklukan-negeri-syam-02"
+      "source": "https://ebooksunnah.com/tarikh/penaklukan-negeri-syam-02",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3668,
@@ -7587,7 +7675,9 @@
       "categories": [
         "Tarikh"
       ],
-      "source": "https://ebooksunnah.com/tarikh/penaklukan-negeri-syam-01"
+      "source": "https://ebooksunnah.com/tarikh/penaklukan-negeri-syam-01",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3667,
@@ -7595,7 +7685,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/tata-cara-umrah-disertai-doa-doa-pilihan"
+      "source": "https://ebooksunnah.com/fiqih/tata-cara-umrah-disertai-doa-doa-pilihan",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3666,
@@ -7603,7 +7695,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/ibarat-lebah"
+      "source": "https://ebooksunnah.com/dakwah/ibarat-lebah",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3665,
@@ -7611,7 +7705,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/menyingkap-kebathilan-konsep-karma-dalam-perspektif-islam"
+      "source": "https://ebooksunnah.com/aqidah/menyingkap-kebathilan-konsep-karma-dalam-perspektif-islam",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3664,
@@ -7619,7 +7715,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/siapakah-asyariyah-itu"
+      "source": "https://ebooksunnah.com/aqidah/siapakah-asyariyah-itu",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3663,
@@ -7627,7 +7725,9 @@
       "categories": [
         "Khutbah"
       ],
-      "source": "https://ebooksunnah.com/khutbah/kala-hujan-tak-kunjung-turun"
+      "source": "https://ebooksunnah.com/khutbah/kala-hujan-tak-kunjung-turun",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3662,
@@ -7635,7 +7735,9 @@
       "categories": [
         "Khutbah"
       ],
-      "source": "https://ebooksunnah.com/khutbah/merenungi-panasnya-musim-kemarau"
+      "source": "https://ebooksunnah.com/khutbah/merenungi-panasnya-musim-kemarau",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3661,
@@ -7643,7 +7745,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/tuntunan-shalat-sesuai-sunnah-berdasarkan-penjelasan-ulama-syafiiyyah"
+      "source": "https://ebooksunnah.com/fiqih/tuntunan-shalat-sesuai-sunnah-berdasarkan-penjelasan-ulama-syafiiyyah",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3660,
@@ -7652,7 +7756,9 @@
         "Aqidah",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/sikap-ahlussunnah-terhadap-pelaku-dosa-besar"
+      "source": "https://ebooksunnah.com/aqidah/sikap-ahlussunnah-terhadap-pelaku-dosa-besar",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3659,
@@ -7660,7 +7766,9 @@
       "categories": [
         "Tazkiyatun Nafs"
       ],
-      "source": "https://ebooksunnah.com/tazkiyatun-nafs/menepi"
+      "source": "https://ebooksunnah.com/tazkiyatun-nafs/menepi",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3655,
@@ -7668,7 +7776,9 @@
       "categories": [
         "Al-Quran Al-Karim"
       ],
-      "source": "https://ebooksunnah.com/al-quran-al-karim/tafsir-10-ayat-awal-surat-al-kahfi"
+      "source": "https://ebooksunnah.com/al-quran-al-karim/tafsir-10-ayat-awal-surat-al-kahfi",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3654,
@@ -7676,7 +7786,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/fikih-seputar-anak-dari-balita-hingga-dewasa"
+      "source": "https://ebooksunnah.com/fiqih/fikih-seputar-anak-dari-balita-hingga-dewasa",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3653,
@@ -7684,7 +7796,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/penjelasan-kitab-arbain-nawawiyah-hadits-1-8"
+      "source": "https://ebooksunnah.com/fiqih/penjelasan-kitab-arbain-nawawiyah-hadits-1-8",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3652,
@@ -7692,7 +7806,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/ragam-nimat-kubur"
+      "source": "https://ebooksunnah.com/aqidah/ragam-nimat-kubur",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3651,
@@ -7701,7 +7817,9 @@
         "Hadits",
         "Manhaj"
       ],
-      "source": "https://ebooksunnah.com/hadits/arbain-mengikuti-manhaj-shohabat"
+      "source": "https://ebooksunnah.com/hadits/arbain-mengikuti-manhaj-shohabat",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3650,
@@ -7709,7 +7827,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/kerusakan-akal-dan-jiwa-pembela-lgbt"
+      "source": "https://ebooksunnah.com/dakwah/kerusakan-akal-dan-jiwa-pembela-lgbt",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3649,
@@ -7717,7 +7837,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/kehidupan-alam-barzakh"
+      "source": "https://ebooksunnah.com/aqidah/kehidupan-alam-barzakh",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3648,
@@ -7725,7 +7847,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/pendorong-untuk-mengingkari-bidah-dan-perkara-perkara-baru"
+      "source": "https://ebooksunnah.com/aqidah/pendorong-untuk-mengingkari-bidah-dan-perkara-perkara-baru",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3646,
@@ -7733,7 +7857,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/taman-kaum-cendekia-dan-hiburan-bagi-orang-orang-mulia"
+      "source": "https://ebooksunnah.com/dakwah/taman-kaum-cendekia-dan-hiburan-bagi-orang-orang-mulia",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3645,
@@ -7741,7 +7867,9 @@
       "categories": [
         "Biografi"
       ],
-      "source": "https://ebooksunnah.com/biografi/imam-muslim-dan-kitab-shahihnya"
+      "source": "https://ebooksunnah.com/biografi/imam-muslim-dan-kitab-shahihnya",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3644,
@@ -7749,7 +7877,9 @@
       "categories": [
         "Biografi"
       ],
-      "source": "https://ebooksunnah.com/biografi/imam-bukhari-dan-kitabnya-al-jami-ash-shahih"
+      "source": "https://ebooksunnah.com/biografi/imam-bukhari-dan-kitabnya-al-jami-ash-shahih",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3643,
@@ -7757,7 +7887,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/bersikap-lembutlah-ahlus-sunnah-terhadap-ahlus-sunnah"
+      "source": "https://ebooksunnah.com/dakwah/bersikap-lembutlah-ahlus-sunnah-terhadap-ahlus-sunnah",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3638,
@@ -7766,7 +7898,9 @@
         "Biografi",
         "Tarikh"
       ],
-      "source": "https://ebooksunnah.com/biografi/perjalanan-hidup-umar-bin-abdul-aziz-menurut-riwayat-imam-malik-bin-anas-dan-sahabat-sahabatnya"
+      "source": "https://ebooksunnah.com/biografi/perjalanan-hidup-umar-bin-abdul-aziz-menurut-riwayat-imam-malik-bin-anas-dan-sahabat-sahabatnya",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3637,
@@ -7774,7 +7908,9 @@
       "categories": [
         "Muslimah & Keluarga"
       ],
-      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/ringkasan-hak-hak-yang-terabaikan-materi-ulasan-tentang-hak-istri-hak-suami"
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/ringkasan-hak-hak-yang-terabaikan-materi-ulasan-tentang-hak-istri-hak-suami",
+      "checked_at": "2026-12-08",
+      "read_status": "not-found"
     },
     {
       "id": 3636,
@@ -37186,6 +37322,6 @@
       "source": "https://ebooksunnah.com/fiqih/e-book-ramadhan-bersama-nabi"
     }
   ],
-  "last_catalog_check": "2026-12-07",
-  "last_link_sync": "2026-12-07"
+  "last_catalog_check": "2026-12-08",
+  "last_link_sync": "2026-12-08"
 }
