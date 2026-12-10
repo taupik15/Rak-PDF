@@ -3,6 +3,60 @@
   "snapshot": "19 November 2026",
   "books": [
     {
+      "title": "7 Koreksi dalam Aqidah Thohawiyyah - Kajian kritis terhadap redaksi, kandungan, dan kesesuaiannya dengan Aqidah Salaf",
+      "categories": [
+        "Aqidah"
+      ],
+      "source": "https://ebooksunnah.com/aqidah/7-koreksi-dalam-aqidah-thohawiyyah-kajian-kritis-terhadap-redaksi-kandungan-dan-kesesuaiannya-dengan-aqidah-salaf",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
+    },
+    {
+      "title": "32 Riwayat Orang-Orang yang Bermimpi Bertemu Alloh",
+      "categories": [
+        "Tazkiyatun Nafs"
+      ],
+      "source": "https://ebooksunnah.com/tazkiyatun-nafs/32-riwayat-orang-orang-yang-bermimpi-bertemu-alloh",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Menyendiri dan Tidak Dikenal di Era Medsos",
+      "categories": [
+        "Tazkiyatun Nafs"
+      ],
+      "source": "https://ebooksunnah.com/tazkiyatun-nafs/menyendiri-dan-tidak-dikenal-di-era-medsos",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Empat Petunjuk Nabi صلى الله عليه وسلم – Dalam Hadits Hudzaifah رضي الله عنه",
+      "categories": [
+        "Manhaj"
+      ],
+      "source": "https://ebooksunnah.com/manhaj/empat-petunjuk-nabi-dalam-hadits-hudzaifah",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Tips Agar Bisa Membaca Kitab Gundul",
+      "categories": [
+        "Tholabul Ilmi"
+      ],
+      "source": "https://ebooksunnah.com/tholabul-ilmi/tips-agar-bisa-membaca-kitab-gundul",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
+    },
+    {
+      "title": "Catatan Penting Fikih Wanita Muslimah - Peringatan atas Hukum-Hukum Khusus bagi Perempuan dalam Islam",
+      "categories": [
+        "Muslimah & Keluarga"
+      ],
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/catatan-penting-fikih-wanita-muslimah-peringatan-atas-hukum-hukum-khusus-bagi-perempuan-dalam-islam",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
+    },
+    {
       "title": "Metode-Metode Penetapan Hukum dalam Kebijakan Syariat",
       "categories": [
         "Fiqih"
@@ -2330,7 +2384,7 @@
         "Muslimah & Keluarga"
       ],
       "source": "https://ebooksunnah.com/muslimah-dan-keluarga/untuk-suamiku",
-      "checked_at": "2026-12-03",
+      "checked_at": "2026-12-10",
       "read_status": "not-found"
     },
     {
@@ -8328,7 +8382,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/mukhtasar-al-muzani"
+      "source": "https://ebooksunnah.com/fiqih/mukhtasar-al-muzani",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3577,
@@ -8336,7 +8392,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/jawaban-yang-shahih-bagi-mereka-yang-mengubah-agama-al-masih-06"
+      "source": "https://ebooksunnah.com/aqidah/jawaban-yang-shahih-bagi-mereka-yang-mengubah-agama-al-masih-06",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3576,
@@ -8344,7 +8402,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/jawaban-yang-shahih-bagi-mereka-yang-mengubah-agama-al-masih-05"
+      "source": "https://ebooksunnah.com/aqidah/jawaban-yang-shahih-bagi-mereka-yang-mengubah-agama-al-masih-05",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3575,
@@ -8352,7 +8412,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/jawaban-yang-shahih-bagi-mereka-yang-mengubah-agama-al-masih-04"
+      "source": "https://ebooksunnah.com/aqidah/jawaban-yang-shahih-bagi-mereka-yang-mengubah-agama-al-masih-04",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3574,
@@ -8360,7 +8422,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/jawaban-yang-shahih-bagi-mereka-yang-mengubah-agama-al-masih-03"
+      "source": "https://ebooksunnah.com/aqidah/jawaban-yang-shahih-bagi-mereka-yang-mengubah-agama-al-masih-03",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3573,
@@ -8368,7 +8432,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/jawaban-yang-shahih-bagi-mereka-yang-mengubah-agama-al-masih-02"
+      "source": "https://ebooksunnah.com/aqidah/jawaban-yang-shahih-bagi-mereka-yang-mengubah-agama-al-masih-02",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3572,
@@ -8376,7 +8442,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/jawaban-yang-shahih-bagi-mereka-yang-mengubah-agama-al-masih-01"
+      "source": "https://ebooksunnah.com/aqidah/jawaban-yang-shahih-bagi-mereka-yang-mengubah-agama-al-masih-01",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3571,
@@ -8384,7 +8452,9 @@
       "categories": [
         "Hadits"
       ],
-      "source": "https://ebooksunnah.com/hadits/faedah-faedah-umdatul-ahkam-57yg7w"
+      "source": "https://ebooksunnah.com/hadits/faedah-faedah-umdatul-ahkam-57yg7w",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3570,
@@ -8392,7 +8462,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/itiqad-aimmatil-hadits-mengenal-akidah-para-imam-ahlul-hadits"
+      "source": "https://ebooksunnah.com/aqidah/itiqad-aimmatil-hadits-mengenal-akidah-para-imam-ahlul-hadits",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3569,
@@ -8400,7 +8472,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/mengurai-benang-merah-polemik-fikih-transaksi-emas-digital"
+      "source": "https://ebooksunnah.com/fiqih/mengurai-benang-merah-polemik-fikih-transaksi-emas-digital",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3568,
@@ -8408,7 +8482,9 @@
       "categories": [
         "Muslimah & Keluarga"
       ],
-      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/istri-gugat-cerai"
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/istri-gugat-cerai",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3567,
@@ -8417,7 +8493,9 @@
         "Fiqih",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/fiqih/qunut-shubuh"
+      "source": "https://ebooksunnah.com/fiqih/qunut-shubuh",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3566,
@@ -8425,7 +8503,9 @@
       "categories": [
         "Anak"
       ],
-      "source": "https://ebooksunnah.com/anak/mengenal-kuman-makhluk-kecil-ciptaan-allah"
+      "source": "https://ebooksunnah.com/anak/mengenal-kuman-makhluk-kecil-ciptaan-allah",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3565,
@@ -8433,7 +8513,9 @@
       "categories": [
         "Anak"
       ],
-      "source": "https://ebooksunnah.com/anak/aku-belajar-karena-allah"
+      "source": "https://ebooksunnah.com/anak/aku-belajar-karena-allah",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3564,
@@ -8441,7 +8523,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/arbain-ushul-fiqih"
+      "source": "https://ebooksunnah.com/fiqih/arbain-ushul-fiqih",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3563,
@@ -8449,7 +8533,9 @@
       "categories": [
         "Muslimah & Keluarga"
       ],
-      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/nasehat-singkat-dalam-mengarungi-bahtera-rumah-tangga"
+      "source": "https://ebooksunnah.com/muslimah-dan-keluarga/nasehat-singkat-dalam-mengarungi-bahtera-rumah-tangga",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3562,
@@ -8457,7 +8543,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/ketika-dua-geng-muslim-saling-membunuh-berebut-sayap-nyamuk"
+      "source": "https://ebooksunnah.com/dakwah/ketika-dua-geng-muslim-saling-membunuh-berebut-sayap-nyamuk",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3561,
@@ -8465,7 +8553,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/langkah-bertaubat-dari-korupsi"
+      "source": "https://ebooksunnah.com/dakwah/langkah-bertaubat-dari-korupsi",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3560,
@@ -8473,7 +8563,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/1000-kawan-masih-sedikit-1-musuh-sudah-banyak"
+      "source": "https://ebooksunnah.com/dakwah/1000-kawan-masih-sedikit-1-musuh-sudah-banyak",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3559,
@@ -8482,7 +8574,9 @@
         "Dakwah",
         "Tarikh"
       ],
-      "source": "https://ebooksunnah.com/dakwah/kemajuan-dan-kemunduran"
+      "source": "https://ebooksunnah.com/dakwah/kemajuan-dan-kemunduran",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3558,
@@ -8490,7 +8584,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/pengantar-lengkap-fikih-imam-ahmad-dan-takhrij-para-ulama-mazhab-hanbali-02"
+      "source": "https://ebooksunnah.com/fiqih/pengantar-lengkap-fikih-imam-ahmad-dan-takhrij-para-ulama-mazhab-hanbali-02",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3556,
@@ -8498,7 +8594,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/pengantar-lengkap-fikih-imam-ahmad-dan-takhrij-para-ulama-mazhab-hanbali-01"
+      "source": "https://ebooksunnah.com/fiqih/pengantar-lengkap-fikih-imam-ahmad-dan-takhrij-para-ulama-mazhab-hanbali-01",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3555,
@@ -8506,7 +8604,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/hajatan-nikah-antara-adat-dan-syariat"
+      "source": "https://ebooksunnah.com/dakwah/hajatan-nikah-antara-adat-dan-syariat",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3554,
@@ -8514,7 +8614,9 @@
       "categories": [
         "Aqidah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/kitab-iman-dan-syariat"
+      "source": "https://ebooksunnah.com/aqidah/kitab-iman-dan-syariat",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3553,
@@ -8522,7 +8624,9 @@
       "categories": [
         "Anak"
       ],
-      "source": "https://ebooksunnah.com/anak/aku-ingin-berkurban"
+      "source": "https://ebooksunnah.com/anak/aku-ingin-berkurban",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3552,
@@ -8530,7 +8634,9 @@
       "categories": [
         "Anak"
       ],
-      "source": "https://ebooksunnah.com/anak/mengenal-huruf-huruf-di-awal-surat-al-quran"
+      "source": "https://ebooksunnah.com/anak/mengenal-huruf-huruf-di-awal-surat-al-quran",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3551,
@@ -8538,7 +8644,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/semua-posisi-ada-ujiannya-alloh-cinta-yang-profesional"
+      "source": "https://ebooksunnah.com/dakwah/semua-posisi-ada-ujiannya-alloh-cinta-yang-profesional",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3550,
@@ -8546,7 +8654,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/agar-tidak-diganggu-setan"
+      "source": "https://ebooksunnah.com/dakwah/agar-tidak-diganggu-setan",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3549,
@@ -8555,7 +8665,9 @@
         "Aqidah",
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/aqidah/pengantar-mazhab-imam-ahmad-bin-hanbal"
+      "source": "https://ebooksunnah.com/aqidah/pengantar-mazhab-imam-ahmad-bin-hanbal",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3548,
@@ -8563,7 +8675,9 @@
       "categories": [
         "Anak"
       ],
-      "source": "https://ebooksunnah.com/anak/lebah-yang-taat"
+      "source": "https://ebooksunnah.com/anak/lebah-yang-taat",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3547,
@@ -8571,7 +8685,9 @@
       "categories": [
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/dakwah/manfaatkan-5-perkara-sebelum-5-perkara"
+      "source": "https://ebooksunnah.com/dakwah/manfaatkan-5-perkara-sebelum-5-perkara",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3546,
@@ -8580,7 +8696,9 @@
         "Aqidah",
         "Dakwah"
       ],
-      "source": "https://ebooksunnah.com/aqidah/arbain-jannah-sifat-jannah-kenikmatannya-dan-penghuninya"
+      "source": "https://ebooksunnah.com/aqidah/arbain-jannah-sifat-jannah-kenikmatannya-dan-penghuninya",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3545,
@@ -8588,7 +8706,9 @@
       "categories": [
         "Fiqih"
       ],
-      "source": "https://ebooksunnah.com/fiqih/al-waroqot-dasar-ushul-fiqih"
+      "source": "https://ebooksunnah.com/fiqih/al-waroqot-dasar-ushul-fiqih",
+      "checked_at": "2026-12-10",
+      "read_status": "not-found"
     },
     {
       "id": 3544,
@@ -37402,6 +37522,6 @@
       "source": "https://ebooksunnah.com/fiqih/e-book-ramadhan-bersama-nabi"
     }
   ],
-  "last_catalog_check": "2026-12-09",
-  "last_link_sync": "2026-12-09"
+  "last_catalog_check": "2026-12-10",
+  "last_link_sync": "2026-12-10"
 }
